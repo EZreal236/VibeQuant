@@ -1,0 +1,10 @@
+[
+  {
+    "id": "tick-live",
+    "name": "Advance live paper-trading account",
+    "schedule": "*/15 * * * *",
+    "handler": "./cron/tick-live.js",
+    "enabled": true,
+    "timeout": 120
+  }
+]
